@@ -1,2 +1,5 @@
-# codeaibc-shafqat-receptionist-v3
-receptionist-v3 by shafqat Ali
+# receptionist-v3
+
+Built by **shafqat Ali** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/shafqat/receptionist-v3/
